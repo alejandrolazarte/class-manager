@@ -20,10 +20,10 @@
   "devDependencies": {
     "@azure/data-tables": "13.3.2",
     "@azure/storage-blob": "12.34.0",
-    "@playwright/test": "1.63.0",
-    "@types/node": "^22.20.4",
-    "prettier": "^3.9.9",
-    "serve": "^14.2.6",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.20.7",
+    "prettier": "^3.10.1",
+    "serve": "^14.2.8",
     "typescript": "~7.0.2"
   }
 }
