@@ -38,7 +38,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Error reporting">
-    <PackageVersion Include="Sentry.AspNetCore" Version="6.12.1" />
+    <PackageVersion Include="Sentry.AspNetCore" Version="7.1.0" />
   </ItemGroup>
 
   <ItemGroup Label="Security">
